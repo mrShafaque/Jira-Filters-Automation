@@ -1,0 +1,150 @@
+{
+  "cookies": [
+    {
+      "name": "atlassian.account.ffs.id",
+      "value": "3c0a08a2-1c93-4ad6-b656-88faf9146c9c",
+      "domain": "id.atlassian.com",
+      "path": "/",
+      "expires": 1801308018.578,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "atlassian.account.xsrf.token",
+      "value": "b6a8faad-6582-4ba5-b336-854e504fc512",
+      "domain": "id.atlassian.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "%220688ce1f-8969-44df-b13b-0a3ca4799789%22",
+      "domain": ".atlassian.com",
+      "path": "/",
+      "expires": 1801308018,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cuid",
+      "value": "94657a50355c4a1688dadfaba44dcc19",
+      "domain": ".atlassian.com",
+      "path": "/",
+      "expires": 1804332019,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cuid",
+      "value": "94657a50355c4a1688dadfaba44dcc19",
+      "domain": ".id.atlassian.com",
+      "path": "/",
+      "expires": 1804332019,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1769772020321,\"i_b\":\"tn8DB1SpI24sTuS/abG+LS9j9Ci9sAto7I0O4O/h324\",\"i_e\":{\"enable_itp_optimization\":3}}",
+      "domain": "id.atlassian.com",
+      "path": "/",
+      "expires": 1785324020,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "atlassian.account.code.verifier",
+      "value": "vDnUBtDg1_G66RTv75WGdq79_5xwZs7w0FZFyLJJ_Ylm",
+      "domain": "id.atlassian.com",
+      "path": "/",
+      "expires": 1769775628.481,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "GCLB",
+      "value": "\"defde7fe68f887b1\"",
+      "domain": "xp.atlassian.com",
+      "path": "/",
+      "expires": 1769772030.568,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-GAPS",
+      "value": "1:zjncCdfnKK_ZAiV1enoBisySCrCGOg:VlizBpyNkIs4_ln6",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1804332028.767,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "OTZ",
+      "value": "8457800_34_34__34_",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1772364029,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "NID",
+      "value": "528=DHLideFlnemFRTPOuzrme9uddMfUpo7DbmZIL8cK1ECqRRg_pMcf52I2ki_src_zOvqG3r5npJEFCYLkl4XPFHpoEufXCzqtQFW9epYsALIPS4Qq8W675gV3xguOGYVHGvmK00hc14-EMWsPompu8xO-FFeE0LxKWeFkRb23ZDN2cNtfkNTua9dPGnZGNH_vdET6xIkns5F3Xwod",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1785583230.818,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://id.atlassian.com",
+      "localStorage": [
+        {
+          "name": "statsig.session_id.3569395337",
+          "value": "{\"sessionID\":\"c6e2410d-9f1f-4ef4-8eb2-0db5b1faa2b5\",\"startTime\":1769772019400,\"lastUpdate\":1769772028974}"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"0688ce1f-8969-44df-b13b-0a3ca4799789\""
+        },
+        {
+          "name": "awc.session.expiry",
+          "value": "1769773825667"
+        },
+        {
+          "name": "__cuid",
+          "value": "94657a50355c4a1688dadfaba44dcc19"
+        },
+        {
+          "name": "awc.session.id",
+          "value": "1769772018589"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.recaptcha.net",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "anZwaXZrMThpejhscQ=="
+        }
+      ]
+    }
+  ]
+}

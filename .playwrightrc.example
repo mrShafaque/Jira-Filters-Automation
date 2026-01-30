@@ -1,0 +1,11 @@
+# Example Playwright configuration file
+# Copy this to .playwrightrc and customize as needed
+
+# Jira Configuration
+JIRA_BASE_URL=https://your-jira-instance.atlassian.net
+JIRA_USERNAME=your-email@example.com
+JIRA_PASSWORD=your-api-token-or-password
+
+# Test Configuration
+HEADLESS=true
+SLOW_MO=0

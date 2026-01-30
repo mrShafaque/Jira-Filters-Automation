@@ -1,0 +1,30 @@
+{
+  "name": "jira-filters-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for Jira Filters workflow",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:open-items": "playwright test tests/jira-filters.spec.ts --grep 'Open Items Filter'",
+    "test:closed-items": "playwright test tests/jira-filters.spec.ts --grep 'Closed Items Filter'",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "jira",
+    "qa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.3.3"
+  }
+}
